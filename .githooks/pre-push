@@ -1,0 +1,14 @@
+#!/bin/sh
+# Chặn đẩy code (git push) trực tiếp lên nhánh main; bắt buộc tạo Pull Request.
+
+while read local_ref local_sha remote_ref remote_sha; do
+    if [ "$remote_ref" = "refs/heads/main" ]; then
+        echo "=============================================================="
+        echo "[BỊ CHẶN] Không được phép push trực tiếp lên nhánh 'main'!"
+        echo "Hãy push lên nhánh tính năng (vd: feat/...) và tạo Pull Request."
+        echo "=============================================================="
+        exit 1
+    fi
+done
+
+exit 0
