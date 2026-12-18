@@ -16,3 +16,15 @@ venv/
 *.fdb_latexmk
 test_*
 
+# Tai lieu tham khao & file nhap noi bo (khong push len GitHub)
+Bài giảng/
+report/Nhận xét, câu hỏi sau khi đọc báo cáo Khánh_11_30_26/
+report/SLTK_NHÓM18_báo cáo thuyết trình update *.ipynb
+report/BaoCao_Data_Mau_*.md
+report/SLTK_NHOM18_Data_Mau_*
+data/data_mau_*
+data/Data mẫu *
+outputs/figures/data_mau_*
+.ipynb_checkpoints/
+
+
